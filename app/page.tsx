@@ -7,8 +7,8 @@ const store = {
   genre: "すき焼き、しゃぶしゃぶ、かき、和食",
   address: "東京都港区元麻布3-10-12",
   addressWithGuide: "東京都港区元麻布3-10-12 安全寺門前",
-  phone: "050-5590-8138",
-  secondaryPhone: "080-9195-0429",
+  phone: "080-9195-0429",
+  secondaryPhone: "050-5590-8138",
   hours: "月・火・水・木・金・土 18:00 - 23:00（L.O. 22:30）",
   closed: "日・祝日、ほか不定休",
   access: "麻布十番駅から徒歩約8分、六本木駅から徒歩約10分。麻布十番駅から381m。",
@@ -23,36 +23,37 @@ const store = {
 };
 
 const features = [
-  "元麻布の古民家レストランとして、米沢牛のすき焼き、米沢牛のしゃぶしゃぶ、牡蠣料理を中心に提供。",
-  "食べログ掲載情報では、ジャンルは「すき焼き、しゃぶしゃぶ、かき」。麻布十番駅から徒歩約8分。",
-  "公式サイトでは、日本各地の牡蠣、広島産ブランド牡蠣、米沢牛のすき焼き、米沢牛のしゃぶしゃぶを案内。",
-  "完全予約制。席のみ予約の場合もコース料理の提供と案内されています。"
+  "元麻布の古民家で、米沢牛のすき焼き・しゃぶしゃぶと牡蠣料理を味わう完全予約制の和食店です。",
+  "麻布十番駅から徒歩約8分。季節のおばんざいを盛り込む花籠と、米沢牛の鍋料理を組み合わせたコースを用意しています。",
+  "牡蠣も楽しみたい方には、牡蠣と花籠を添えるカウンター限定コースがあります。",
+  "2階フロアの貸切プランもあります。人数や利用条件は公式予約ページでご確認ください。"
 ];
 
 const menuItems = [
   {
-    title: "米沢牛のとろけるすき焼き",
-    detail:
-      "米沢牛のすき焼きを中心にしたコース。公式サイトでは、季節のおやさいを使った前菜、水菓子・フルーツを含む内容が案内されています。",
-    price: "13,200円（税込）から"
+    "title": "米沢牛のすき焼き",
+    "detail": "米沢牛のすき焼きを中心に味わうコース。",
+    "price": "13,200円（税込）"
   },
   {
-    title: "米沢牛の飲めるしゃぶしゃぶ",
-    detail:
-      "米沢牛のしゃぶしゃぶを中心にしたコース。柚子ぽん酢、ごまだれで味わう内容として公式サイトに掲載されています。",
-    price: "13,200円（税込）から"
+    "title": "米沢牛のしゃぶしゃぶ",
+    "detail": "米沢牛をしゃぶしゃぶで楽しむコース。",
+    "price": "13,200円（税込）"
   },
   {
-    title: "生牡蠣と海鮮の米沢牛すき焼き会席",
-    detail:
-      "食べログ掲載のコース情報では、生牡蠣、海鮮、米沢牛すき焼きを組み合わせた会席が案内されています。",
-    price: "16,200円（税込）"
+    "title": "季節のおばんざい花籠と米沢牛",
+    "detail": "季節のおばんざい花籠に、米沢牛のすき焼きまたはしゃぶしゃぶを組み合わせます。",
+    "price": "各16,500円（税込）"
   },
   {
-    title: "山と海｜和牛ロースト、生牡蠣、海鮮 米沢牛すき焼き会席",
-    detail:
-      "和牛ロースト、生牡蠣、海鮮、米沢牛すき焼きを一席で楽しむ会席として食べログに掲載されています。",
-    price: "18,800円（税込）"
+    "title": "牡蠣・花籠・米沢牛すき焼き",
+    "detail": "カウンター限定。1日2組、4名様までのコースです。",
+    "price": "19,800円（税込）"
+  },
+  {
+    "title": "2階フロア貸切プラン",
+    "detail": "10〜20名ほどの集まりに。詳細な人数・提供条件は予約ページをご確認ください。",
+    "price": "1名25,000円（税込）"
   }
 ];
 
@@ -63,15 +64,15 @@ const infoRows = [
   ["ローマ字表記", store.romajiName],
   ["業態", "和牛すき焼き、しゃぶしゃぶ、牡蠣料理、海鮮、和食"],
   ["住所", store.addressWithGuide],
-  ["電話番号", `${store.phone} / ${store.secondaryPhone}`],
+  ["電話番号", store.phone],
   ["営業時間", store.hours],
   ["定休日", store.closed],
   ["予約", "完全予約制"],
   ["アクセス", store.access],
-  ["予算目安", "夜 15,000円から19,999円"],
+  
   ["席数", "24席"],
   ["個室", "半個室あり"],
-  ["貸切", "20人以下可"],
+  ["貸切", "2階フロア貸切プランあり（10〜20名ほど）"],
   ["禁煙・喫煙", "全席禁煙"],
   ["駐車場", "なし。近隣にコインパーキングあり"],
   ["支払い方法", "カード可。電子マネー不可、QRコード決済不可"],
@@ -84,28 +85,28 @@ const infoRows = [
 
 const faqs = [
   {
-    q: "牡蠣と肉 あざぶいろは｜麻布十番 和牛すき焼き・しゃぶしゃぶはどんなお店ですか？",
-    a: "麻布十番・元麻布エリアにある、米沢牛のすき焼き、しゃぶしゃぶ、牡蠣、海鮮を中心にした和食店です。"
+    "q": "あざぶいろははどんなお店ですか？",
+    "a": "元麻布の古民家で、米沢牛のすき焼き・しゃぶしゃぶ、牡蠣料理を味わえる完全予約制の和食店です。"
   },
   {
-    q: "最寄り駅はどこですか？",
-    a: "麻布十番駅が最寄りです。食べログ掲載情報では麻布十番駅から381m、徒歩約8分です。六本木駅からは徒歩約10分です。"
+    "q": "最寄り駅はどこですか？",
+    "a": "麻布十番駅から徒歩約8分、六本木駅から徒歩約10分です。住所は東京都港区元麻布3-10-12、安全寺門前です。"
   },
   {
-    q: "すき焼きとしゃぶしゃぶはありますか？",
-    a: "公式サイトと食べログで、米沢牛のすき焼き、米沢牛のしゃぶしゃぶ、米沢牛すき焼き会席が確認できます。"
+    "q": "コースの価格は？",
+    "a": "米沢牛のすき焼き・しゃぶしゃぶは各13,200円（税込）、季節のおばんざい花籠付きは各16,500円（税込）です。牡蠣付きのカウンター限定コースもあります。"
   },
   {
-    q: "牡蠣料理はありますか？",
-    a: "公式サイトでは日本各地の牡蠣、広島産ブランド牡蠣が案内され、食べログではジャンルに「かき」が掲載されています。"
+    "q": "牡蠣を楽しめるコースはありますか？",
+    "a": "牡蠣・花籠・米沢牛すき焼きのカウンター限定コースは19,800円（税込）です。1日2組、4名様までのプランです。"
   },
   {
-    q: "予約できますか？",
-    a: "完全予約制として掲載されています。公式予約ページまたは食べログから予約情報を確認できます。"
+    "q": "予約方法は？",
+    "a": "完全予約制です。公式予約ページから日時・人数・コースを選んでご予約ください。電話は080-9195-0429です。"
   },
   {
-    q: "営業時間と定休日は？",
-    a: "月曜から土曜は18:00から23:00、ラストオーダーは22:30です。日曜・祝日は定休日、ほか不定休と掲載されています。"
+    "q": "営業時間と定休日は？",
+    "a": "月曜から土曜は18:00〜23:00、ラストオーダー22:30です。日曜・祝日定休のほか不定休があります。"
   }
 ];
 
@@ -241,7 +242,7 @@ const jsonLd = {
   url: "https://azabu-iroha.vercel.app",
   sameAs: [store.officialUrl, store.tabelogUrl, store.instagramUrl],
   acceptsReservations: true,
-  priceRange: "￥15,000～￥19,999",
+  priceRange: "￥13,200～",
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
@@ -260,7 +261,7 @@ const jsonLd = {
 export default function Home() {
   return (
     <main>
-      <script
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"FAQPage",mainEntity:faqs.map(({q,a})=>({"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:a}}))})}} /><script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
@@ -278,7 +279,7 @@ export default function Home() {
         </nav>
       </header>
 
-      <section id="top" className="hero">
+      <section id="top" className="hero refreshHero"><img className="refreshHeroPhoto" src="/images/refresh-hero.jpg" alt="あざぶいろはの店舗写真" width="1179" height="787" fetchPriority="high" />
         <div className="heroMedia" aria-hidden="true">
           <div className="heroPlate">
             <span>牡蠣</span>
@@ -289,7 +290,7 @@ export default function Home() {
         </div>
         <div className="heroText">
           <p className="eyebrow">麻布十番・元麻布 / 和牛すき焼き・しゃぶしゃぶ・牡蠣料理</p>
-          <h1>{store.name}</h1>
+          <h1><small>牡蠣と肉</small>あざぶいろは<small>AZABU IROHA</small></h1>
           <p className="lead">
             麻布十番駅近く、元麻布の「牡蠣と肉 あざぶいろは」。米沢牛のすき焼き、
             米沢牛のしゃぶしゃぶ、牡蠣、海鮮を中心にした完全予約制の和食店です。
@@ -331,12 +332,12 @@ export default function Home() {
             </article>
           ))}
         </div>
-      </section>
+      </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="あざぶいろはの提供写真" width="1108" height="1477" loading="lazy" /><figcaption>あざぶいろは</figcaption></figure>
 
       <section id="menu" className="section alt">
         <div className="sectionHead">
           <p>Menu</p>
-          <h2>確認できるメニュー・コース情報</h2>
+          <h2>料理・コース</h2>
         </div>
         <div className="menuList">
           {menuItems.map((item) => (
@@ -402,6 +403,19 @@ export default function Home() {
         </address>
       </section>
 
+      <section id="english" className="section">
+        <div className="sectionHead">
+          <p>English Guide</p>
+          <h2>Oyster Azabu Iroha in Azabu Juban</h2>
+        </div>
+        <p className="englishText">
+          {store.englishName} is a Japanese restaurant in Motoazabu near Azabu Juban Station,
+          Tokyo. The restaurant focuses on Yonezawa beef sukiyaki, Yonezawa beef shabu shabu,
+          oysters, seafood and Japanese course dining. Reservations are accepted through the
+          official reservation page.
+        </p>
+      </section>
+
       <section id="faq" className="section alt">
         <div className="sectionHead">
           <p>FAQ</p>
@@ -417,32 +431,19 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="english" className="section">
-        <div className="sectionHead">
-          <p>English Guide</p>
-          <h2>Oyster Azabu Iroha in Azabu Juban</h2>
-        </div>
-        <p className="englishText">
-          {store.englishName} is a Japanese restaurant in Motoazabu near Azabu Juban Station,
-          Tokyo. The restaurant focuses on Yonezawa beef sukiyaki, Yonezawa beef shabu shabu,
-          oysters, seafood and Japanese course dining. Reservations are accepted through the
-          official reservation page.
-        </p>
-      </section>
-
       <section className="section keywords">
         <div className="sectionHead">
           <p>Related Keywords</p>
           <h2>関連キーワード</h2>
         </div>
-        <ul>
+        <details><summary>店名・料理・地域から探す</summary><ul>
           {keywords.map((keyword) => (
             <li key={keyword}>{keyword}</li>
           ))}
-        </ul>
+        </ul></details>
       </section>
 
-      <footer>
+      <section className="section refreshClosing"><h2>米沢牛と牡蠣を、元麻布で。</h2><p>日時・人数・コースを選び、公式予約ページからご予約ください。</p><div className="actions"><a className="primary" href={store.reservationUrl}>空席・コースを確認する</a><a className="secondary" href={`tel:${store.phone}`}>電話で相談する</a></div></section><footer>
         <p>{store.name}</p>
         <p>
           {store.addressWithGuide} / {store.phone}
