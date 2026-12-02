@@ -1,5 +1,5 @@
 const store = {
-  name: "牡蠣と肉 あざぶいろは｜麻布十番 和牛すき焼き・しゃぶしゃぶ",
+  name: "牡蠣と肉 あざぶいろは",
   shortName: "牡蠣と肉 あざぶいろは",
   englishName: "Oyster Azabu Iroha",
   romajiName: "Kaki to Niku Azabu Iroha",
@@ -59,7 +59,7 @@ const menuItems = [
 
 const infoRows = [
   ["正式店名", store.name],
-  ["店舗名", store.shortName],
+  ["店舗名", "牡蠣と肉 あざぶいろは"],
   ["英語表記", store.englishName],
   ["ローマ字表記", store.romajiName],
   ["業態", "和牛すき焼き、しゃぶしゃぶ、牡蠣料理、海鮮、和食"],
@@ -116,7 +116,7 @@ const keywords = [
   "牡蠣と肉 あざぶいろは すき焼き",
   "牡蠣と肉 あざぶいろは しゃぶしゃぶ",
   "牡蠣と肉 あざぶいろは 牡蠣",
-  "あざぶいろは",
+  "牡蠣と肉 あざぶいろは",
   "あざぶいろは 麻布十番",
   "あざぶいろは 元麻布",
   "あざぶいろは 予約",
@@ -220,7 +220,7 @@ const keywords = [
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Restaurant",
-  name: store.name,
+  name: "牡蠣と肉 あざぶいろは",
   alternateName: [store.shortName, store.englishName, store.romajiName],
   description:
     "麻布十番・元麻布の牡蠣と肉 あざぶいろは。米沢牛のすき焼き、しゃぶしゃぶ、牡蠣、海鮮を楽しめる完全予約制の和食店です。",
@@ -266,9 +266,7 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <header className="siteHeader">
-        <a href="#top" className="brand">
-          あざぶいろは
-        </a>
+        <a href="#top" className="brand google-store-brand">{"牡蠣と肉 あざぶいろは"}</a>
         <nav aria-label="ページ内ナビゲーション">
           <a href="#features">特徴</a>
           <a href="#menu">料理</a>
@@ -290,7 +288,7 @@ export default function Home() {
         </div>
         <div className="heroText">
           <p className="eyebrow">麻布十番・元麻布 / 和牛すき焼き・しゃぶしゃぶ・牡蠣料理</p>
-          <h1><small>牡蠣と肉</small>あざぶいろは<small>AZABU IROHA</small></h1>
+          <h1 className="google-store-title">{"牡蠣と肉 あざぶいろは"}</h1>
           <p className="lead">
             麻布十番駅近く、元麻布の「牡蠣と肉 あざぶいろは」。米沢牛のすき焼き、
             米沢牛のしゃぶしゃぶ、牡蠣、海鮮を中心にした完全予約制の和食店です。
@@ -332,7 +330,7 @@ export default function Home() {
             </article>
           ))}
         </div>
-      </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="あざぶいろはの提供写真" width="1108" height="1477" loading="lazy" /><figcaption>あざぶいろは</figcaption></figure>
+      </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="あざぶいろはの提供写真" width="1108" height="1477" loading="lazy" /><figcaption>{"牡蠣と肉 あざぶいろは"}</figcaption></figure>
 
       <section id="menu" className="section alt">
         <div className="sectionHead">

@@ -1,3 +1,4 @@
+import "./google-name.css";
 import type { Metadata } from "next";
 import "./globals.css";
 
@@ -6,7 +7,7 @@ const siteName = "牡蠣と肉 あざぶいろは｜麻布十番 和牛すき焼
 const description =
   "麻布十番・元麻布の牡蠣と肉 あざぶいろは。米沢牛のすき焼き、しゃぶしゃぶ、牡蠣、海鮮を楽しめる完全予約制の店舗情報ページです。";
 
-export const metadata: Metadata = {
+const originalMetadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: `${siteName}【公式情報まとめ】`,
@@ -48,3 +49,5 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     </html>
   );
 }
+
+export const metadata = {...originalMetadata, title:"牡蠣と肉 あざぶいろは", openGraph:{...originalMetadata.openGraph,title:"牡蠣と肉 あざぶいろは"},twitter:{...originalMetadata.twitter,title:"牡蠣と肉 あざぶいろは"}};
